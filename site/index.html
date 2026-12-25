@@ -1,5 +1,5 @@
 <!doctype html><html lang="vi"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Tải USB Sentry cho Windows 10 và 11. Giám sát ổ USB lạ, tự khóa màn hình và quản lý ổ cá nhân."><title>USB Sentry — Bảo vệ USB trên Windows</title>
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=3">
 <body>
 <header><nav><a class="logo" href="#"><svg width="34" height="38" viewBox="0 0 36 40"><path fill="#1957ed" d="M18 1 35 7v12q0 12-17 20Q1 31 1 19V7Z"/><path fill="none" stroke="white" stroke-width="2.3" d="M18 29V10m-4 4 4-4 4 4M18 24l-6-5v-3m6 5 6-5v-2"/></svg>USB <span>Sentry</span></a><a href="#app">Giao diện</a><a href="#guide">Hướng dẫn</a><a href="#stats">Lượt tải</a><a href="#contact">Liên hệ</a><a class="top" href="#download">Tải cho Windows ↓</a></nav></header>
 <main>
@@ -7,15 +7,23 @@
 <div class="tag"><i></i> WINDOWS 10 & 11　 /　 x64</div>
 <h1>USB lạ vừa cắm?<br><em>Máy tự khóa.</em></h1>
 <p>USB Sentry chạy ngầm, ghi tên thiết bị và yêu cầu Windows khóa màn hình khi nhận ra ổ USB lạ hoặc điện thoại kết nối qua WPD.</p>
-<a class="cta" id="get" href="https://github.com/MarcusTr98/USB-Sentry-Download/releases"><svg width="21" height="21" viewBox="0 0 21 21" fill="currentColor"><path d="M0 3l9-1v8H0zm10-1L21 0v10H10zM0 11h9v8l-9-1zm10 0h11v10l-11-2z"/></svg>Tải Setup.exe <span>↓</span></a>
+<a class="cta" id="get" href="https://github.com/MarcusTr98/USB-Sentry-Download/releases"><svg width="21" height="21" viewBox="0 0 21 21" fill="currentColor"><path d="M0 3l9-1v8H0zm10-1L21 0v10H10zM0 11h9v8l-9-1zm10 0h11v10l-11-2z"/></svg>Tải Setup.exe <span>↓</span></a> <a class="how" href="#guide">Hướng dẫn cài đặt ↓</a>
 <div class="meta"><span id="version">Bản thử nghiệm</span> · <span id="size">x64</span> · Đã kèm .NET</div>
 </div><img src="shield.svg" alt="Khiên xanh bảo vệ ổ USB"></section>
 <aside><b>Windows Home</b><span>Mặc định chỉ giám sát và yêu cầu khóa màn hình. Quyền đọc và ghi tệp vẫn có thể còn hiệu lực.</span></aside>
 <section id="app" class="duo"><div><div class="tag">01　 /　 TRÊN MÁY CỦA BẠN</div><h2>Biết ổ nào <br>vừa kết nối.</h2><p>Nhấp đúp biểu tượng khiên cạnh đồng hồ. Chọn ổ cá nhân có số sê-ri hoặc xem lại thời điểm thiết bị lạ xuất hiện.</p><div class="tabs"><button aria-pressed="true">USB của tôi</button><button aria-pressed="false">Lịch sử</button></div></div>
 <figure><img id="shot" src="devices.png" alt="Giao diện USB của tôi"><figcaption>Giao diện Windows 11 Pro · Dữ liệu minh họa</figcaption></figure></section>
-<section id="guide"><div class="tag">02　 /　 BẮT ĐẦU</div><h2>Cài một lần, chạy ngầm.</h2>
-<details open><summary>Máy của tôi được bảo vệ ở mức nào?</summary>Windows 10 22H2 và 11 Home mặc định giám sát. Trên Pro, Education và Enterprise, ứng dụng cấu hình chặn ổ rời, thêm hạn chế truyền tệp WPD với Windows 11. Điện thoại vẫn sạc được. Chế độ cá nhân xử lý USBSTOR sau khi kết nối nên có độ trễ. Một số thiết bị không được nhận diện.</details>
-<details><summary>Cài đặt và kiểm tra thế nào?</summary>Thiết lập Windows Hello, rút ổ USB, thoát phiên bản cũ ở khay hệ thống và chạy Setup.exe với quyền quản trị. Bản thử nghiệm chưa có chữ ký Authenticode. Hãy thử với ổ chứa dữ liệu mẫu và chọn Kiểm tra ổ. Không dùng trên máy do tổ chức quản lý khi chưa được phép. Giữ ứng dụng chạy để tự khóa màn hình.</details>
+<section id="guide"><div class="tag">02　 /　 BẮT ĐẦU</div><h2>Cài USB Sentry trong 4 bước</h2>
+<p class="intro">Dành cho Windows 10 bản 22H2 và Windows 11, máy 64 bit (x64). Không cần cài thêm .NET. Nếu dùng máy của đơn vị, hãy hỏi người phụ trách máy trước khi cài.</p>
+<ol class="steps">
+<li><h3>Chuẩn bị máy</h3>Lưu tài liệu và tháo ổ USB an toàn. Đảm bảo bạn biết cách mở khóa máy bằng Windows Hello (mã PIN, vân tay hoặc khuôn mặt). Nếu đã cài USB Sentry, nhấp chuột phải vào biểu tượng khiên và chọn <b>Thoát ứng dụng</b>.</li>
+<li><h3>Tìm tệp vừa tải</h3>Nhấn <a href="#download">Tải Setup.exe</a> ở đầu trang trên máy Windows. Đợi tải xong, nhấn <kbd>Windows</kbd> + <kbd>E</kbd> để mở cửa sổ tệp. Chọn <b>Downloads (Tải xuống)</b> rồi nhấp đúp vào <b>Setup.exe</b>.</li>
+<li><h3>Cài đặt</h3>Nếu Windows hỏi quyền cài đặt, chỉ chọn <b>Yes (Có)</b> khi đã xác minh đúng tệp. Chọn <b>Next (Tiếp)</b> nếu có, rồi <b>Install (Cài đặt)</b>. Chờ đến khi thấy <b>Finish (Hoàn tất)</b> và nhấn vào đó.</li>
+<li><h3>Kiểm tra sau khi cài</h3>Cửa sổ không tự mở vì ứng dụng chạy ngầm. Nhấn dấu <b>⌃</b> cạnh đồng hồ, tìm khiên có tên <b>USB Sentry</b> rồi nhấp đúp. Bạn cũng có thể mở từ menu <b>Start</b>. Xem trạng thái ở đầu cửa sổ và bấm <b>X</b> để ẩn.</li>
+</ol>
+<div class="help"><b>Windows cảnh báo hoặc yêu cầu mật khẩu quản trị?</b> Bản thử nghiệm chưa có chữ ký xác nhận nhà phát hành của Windows. Nếu không chắc chắn, hãy dừng cài đặt và <a href="#contact">liên hệ Marcus Tran</a>. Không tắt phần mềm bảo mật hoặc gửi mã PIN cho người khác.</div>
+<details><summary>Cắm USB xong máy tự khóa, phải làm sao?</summary>Rút ổ lạ rồi đăng nhập lại như bình thường. Nếu là ổ của bạn, mở USB Sentry, chọn ổ trong <b>USB của tôi</b> khi đang cắm, bấm <b>Cho phép</b> rồi chọn <b>Chỉ dùng USB của tôi</b>. Hãy thử trước với ổ có dữ liệu mẫu. Nút <b>Kiểm tra ổ</b> chỉ thử đọc danh sách tệp.</details>
+<details><summary>Máy của tôi được bảo vệ ở mức nào?</summary>Windows 10 22H2 và 11 Home mặc định giám sát. Trên Pro, Education và Enterprise, ứng dụng cấu hình chặn ổ rời, thêm hạn chế truyền tệp WPD với Windows 11. Điện thoại vẫn sạc được. Chế độ cá nhân xử lý USBSTOR sau khi kết nối nên có độ trễ. Một số thiết bị không được nhận diện.</details>
 <details><summary>Cập nhật có tự động không?</summary>Từ bản 2.2, ứng dụng kiểm tra lúc mở và mỗi 24 giờ qua GitHub Pages. Khi có thông báo, chọn Kiểm tra cập nhật ở khay hệ thống. Sau khi bạn đồng ý, ứng dụng kiểm tra chữ ký thông tin phiên bản và mã SHA-256 của bộ cài. Windows sẽ yêu cầu quyền quản trị. Khi mất mạng, giám sát USB vẫn chạy.</details>
 <details><summary>Dữ liệu nào được gửi đi?</summary>Nhật ký thiết bị lưu trên máy. Ứng dụng không gửi tên USB hay nội dung tệp lên website. GitHub xử lý các yêu cầu truy cập trang, kiểm tra phiên bản và tải bộ cài. <a id="hash" href="https://github.com/MarcusTr98/USB-Sentry-Download/releases">Xem SHA-256</a></details>
 </section>
@@ -24,7 +32,7 @@
 <small id="stamp"></small><p>Chỉ tính Setup.exe từ kênh tải này, gồm cả tải lại và kiểm thử. Số lượt tải không tương đương số người dùng.</p><a href="stats.json">Tải thống kê theo ngày ↗</a></section>
 <section id="contact" aria-label="Liên hệ công việc">
 <div><div class="tag">04　 /　 LIÊN HỆ CÔNG VIỆC</div>
-<h2>Marcus Tran</h2><span>Nhà phát triển USB Sentry</span></div>
+<div class="profile"><img src="marcus-tran.jpg" width="112" height="112" loading="lazy" alt="Chân dung Marcus Tran"><div><h2>Marcus Tran</h2><span>Nhà phát triển USB Sentry</span></div></div></div>
 <address>
 <div><span>SĐT / Zalo</span><a href="tel:+84907640098">0907.640.098</a> <a class="zalo" href="https://zalo.me/84907640098" target="_blank" rel="noopener noreferrer">Mở Zalo ↗</a></div>
 <div><span>Email</span><a href="mailto:marcus.tran2202@gmail.com">marcus.tran2202@gmail.com</a></div>
