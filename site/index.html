@@ -6,9 +6,9 @@
 <section class="hero" id="download"><div>
 <div class="tag"><i></i> WINDOWS 10 & 11　 /　 x64</div>
 <h1>USB lạ vừa cắm?<br><em>Máy tự khóa.</em></h1>
-<p>USB Sentry chạy ngầm, ghi tên thiết bị và yêu cầu Windows khóa màn hình khi nhận ra ổ USB lạ hoặc điện thoại kết nối qua WPD.</p>
+<p>USB Sentry 2.3 chạy ngầm hoàn toàn ngoại tuyến, ghi tên thiết bị và yêu cầu Windows khóa màn hình khi nhận ra ổ USB lạ hoặc điện thoại kết nối qua WPD.</p>
 <a class="cta" id="get" href="https://github.com/MarcusTr98/USB-Sentry-Download/releases"><svg width="21" height="21" viewBox="0 0 21 21" fill="currentColor"><path d="M0 3l9-1v8H0zm10-1L21 0v10H10zM0 11h9v8l-9-1zm10 0h11v10l-11-2z"/></svg>Tải Setup.exe <span>↓</span></a> <a class="how" href="#guide">Hướng dẫn cài đặt ↓</a>
-<div class="meta"><span id="version">Bản thử nghiệm</span> · <span id="size">x64</span> · Đã kèm .NET</div>
+<div class="meta"><span id="version">Bản thử nghiệm</span> · <span id="size">x64</span> · Đã kèm .NET · Cài đặt offline</div>
 </div><img src="shield.svg" alt="Khiên xanh bảo vệ ổ USB"></section>
 <aside><b>Windows Home</b><span>Mặc định chỉ giám sát và yêu cầu khóa màn hình. Quyền đọc và ghi tệp vẫn có thể còn hiệu lực.</span></aside>
 <section id="app" class="duo"><div><div class="tag">01　 /　 TRÊN MÁY CỦA BẠN</div><h2>Biết ổ nào <br>vừa kết nối.</h2><p>Nhấp đúp biểu tượng khiên cạnh đồng hồ. Chọn ổ cá nhân có số sê-ri hoặc xem lại thời điểm thiết bị lạ xuất hiện.</p><div class="tabs"><button aria-pressed="true">USB của tôi</button><button aria-pressed="false">Lịch sử</button></div></div>
@@ -24,8 +24,8 @@
 <div class="help"><b>Windows cảnh báo hoặc yêu cầu mật khẩu quản trị?</b> Bản thử nghiệm chưa có chữ ký xác nhận nhà phát hành của Windows. Nếu không chắc chắn, hãy dừng cài đặt và <a href="#contact">liên hệ Marcus Tran</a>. Không tắt phần mềm bảo mật hoặc gửi mã PIN cho người khác.</div>
 <details><summary>Cắm USB xong máy tự khóa, phải làm sao?</summary>Rút ổ lạ rồi đăng nhập lại như bình thường. Nếu là ổ của bạn, mở USB Sentry, chọn ổ trong <b>USB của tôi</b> khi đang cắm, bấm <b>Cho phép</b> rồi chọn <b>Chỉ dùng USB của tôi</b>. Hãy thử trước với ổ có dữ liệu mẫu. Nút <b>Kiểm tra ổ</b> chỉ thử đọc danh sách tệp.</details>
 <details><summary>Máy của tôi được bảo vệ ở mức nào?</summary>Windows 10 22H2 và 11 Home mặc định giám sát. Trên Pro, Education và Enterprise, ứng dụng cấu hình chặn ổ rời, thêm hạn chế truyền tệp WPD với Windows 11. Điện thoại vẫn sạc được. Chế độ cá nhân xử lý USBSTOR sau khi kết nối nên có độ trễ. Một số thiết bị không được nhận diện.</details>
-<details><summary>Cập nhật có tự động không?</summary>Từ bản 2.2, ứng dụng kiểm tra lúc mở và mỗi 24 giờ qua GitHub Pages. Khi có thông báo, chọn Kiểm tra cập nhật ở khay hệ thống. Sau khi bạn đồng ý, ứng dụng kiểm tra chữ ký thông tin phiên bản và mã SHA-256 của bộ cài. Windows sẽ yêu cầu quyền quản trị. Khi mất mạng, giám sát USB vẫn chạy.</details>
-<details><summary>Dữ liệu nào được gửi đi?</summary>Nhật ký thiết bị lưu trên máy. Ứng dụng không gửi tên USB hay nội dung tệp lên website. GitHub xử lý các yêu cầu truy cập trang, kiểm tra phiên bản và tải bộ cài. <a id="hash" href="https://github.com/MarcusTr98/USB-Sentry-Download/releases">Xem SHA-256</a></details>
+<details><summary>Làm sao cập nhật khi máy không có mạng?</summary>Từ phiên bản 2.3, USB Sentry không kết nối Internet, không tự kiểm tra phiên bản hay tải tệp. Dùng máy có mạng để tải Setup.exe từ trang này, sau đó chuyển bộ cài bằng phương tiện được phép. Đóng bản cũ ở khay hệ thống trước khi chạy bộ cài mới.</details>
+<details><summary>Dữ liệu nào được gửi đi?</summary>Ứng dụng lưu nhật ký trên máy. Chỉ khi bạn mở website hoặc tải bộ cài bằng trình duyệt, GitHub mới xử lý các yêu cầu đó. Thống kê dựa trên lượt tải, không theo dõi máy cài đặt. <a id="hash" href="https://github.com/MarcusTr98/USB-Sentry-Download/releases">Xem SHA-256</a></details>
 </section>
 <section id="stats"><div class="tag">03　 /　 PHÂN PHỐI</div><h2>Lượt tải bộ cài</h2>
 <div class="counts"><div><strong id="total">—</strong><div>tổng lượt tải</div></div><div id="rows"></div></div>
