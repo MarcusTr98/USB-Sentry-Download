@@ -1,0 +1,33 @@
+name: Verify and publish Windows installer
+on:
+  push:
+    branches: ['incoming/v2.*-preview.*']
+permissions:
+  contents: write
+  actions: write
+concurrency:
+  group: promote-installer
+  cancel-in-progress: false
+jobs:
+  promote:
+    if: github.event.created && !github.event.deleted
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+          path: incoming
+          persist-credentials: false
+      - name: Verify signature, upload to draft, check digests and trigger Pages
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          mv incoming/transfer transfer
+          python3 publish.py "${GITHUB_REF_NAME#incoming/}"
+          gh api --method DELETE "repos/$GITHUB_REPOSITORY/git/refs/heads/$GITHUB_REF_NAME"

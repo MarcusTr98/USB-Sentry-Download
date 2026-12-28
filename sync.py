@@ -1,5 +1,6 @@
 """Build the website feed from verified public releases only."""
-import json, subprocess, re, tempfile, datetime
+import json, subprocess, re, datetime
+from verify import verify, number, TAG
 from pathlib import Path
 
 destination='MarcusTr98/USB-Sentry-Download'
@@ -7,19 +8,9 @@ def gh(*cmd):
     return subprocess.check_output(['gh',*cmd])
 def releases(repo):
     rows=json.loads(gh('api','--paginate','--slurp',f'repos/{repo}/releases?per_page=100'))
-    return {r['tag_name']:r for page in rows for r in page if not r['draft'] and re.fullmatch(r'v2\.\d{1,4}\.\d{1,4}-preview\.\d{1,4}',r['tag_name'])}
-def number(tag):return tuple(map(int,re.findall('[0-9]+',tag)))
+    return {r['tag_name']:r for page in rows for r in page if not r['draft'] and TAG.fullmatch(r['tag_name'])}
 def download(repo,tag,filename):
     return gh('release','download',tag,'-R',repo,'-p',filename,'-O','-')
-def verify(tag,raw):
-    data=json.loads(raw)
-    if data['Tag']!=tag or not re.fullmatch('[a-f0-9]{64}',data['Sha256']): raise ValueError('Invalid metadata')
-    import base64
-    with tempfile.NamedTemporaryFile() as sig:
-        sig.write(base64.b64decode(data['Signature'],validate=True));sig.flush()
-        subprocess.run(['openssl','dgst','-sha256','-verify','public.pem','-signature',sig.name],
-            input=(tag+'\n'+data['Sha256']+'\n').encode(),check=True)
-    return data
 def asset(row):
     return next(a for a in row['assets'] if a['name']=='Setup.exe')
 public=releases(destination)
@@ -35,3 +26,13 @@ history=previous.get('history',{})
 history[today]=sum(stats.values())
 path.write_text(json.dumps(dict(tag=tag,published=published,size=asset(public[tag])['size'],counts=stats,history=history),indent=2)+'\n')
 Path('site/version.json').write_text(json.dumps(meta,indent=2)+'\n')
+
+# Keep the static fallback current for visitors without JavaScript.
+html=Path('site/index.html')
+text=html.read_text()
+text=TAG.sub(tag, text)
+text=re.sub(r'(<a id="version"[^>]+>)[^<]+', lambda m: m[1]+tag.replace('-preview.', ' thử nghiệm '), text)
+text=re.sub(r'<time id="published"[^>]+>[^<]+', f'<time id="published" datetime="{published}">' + '/'.join(reversed(published.split('-'))), text)
+size=f"{asset(public[tag])['size']/1e6:.1f}".replace('.', ',')
+text=re.sub(r'<span id="size">[^<]+', f'<span id="size">{size} MB', text)
+html.write_text(text)
