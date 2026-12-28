@@ -27,10 +27,11 @@ tag=max(public,key=number)
 meta=verify(tag,download(destination,tag,'version.json'))
 if asset(public[tag]).get('digest')!='sha256:'+meta['Sha256']: raise ValueError('Invalid public installer')
 today=datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=7))).date().isoformat()
+published=datetime.datetime.fromisoformat(public[tag]['published_at'].replace('Z','+00:00')).astimezone(datetime.timezone(datetime.timedelta(hours=7))).date().isoformat()
 stats={k:asset(v)['download_count'] for k,v in sorted(public.items(),key=lambda x:number(x[0]),reverse=True)}
 path=Path('site/stats.json')
 previous=json.loads(path.read_text()) if path.exists() else {}
 history=previous.get('history',{})
 history[today]=sum(stats.values())
-path.write_text(json.dumps(dict(tag=tag,size=asset(public[tag])['size'],counts=stats,history=history),indent=2)+'\n')
+path.write_text(json.dumps(dict(tag=tag,published=published,size=asset(public[tag])['size'],counts=stats,history=history),indent=2)+'\n')
 Path('site/version.json').write_text(json.dumps(meta,indent=2)+'\n')

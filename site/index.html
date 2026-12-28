@@ -1,18 +1,48 @@
 <!doctype html><html lang="vi"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Tải USB Sentry cho Windows 10 và 11. Giám sát ổ USB lạ, tự khóa màn hình và quản lý ổ cá nhân."><title>USB Sentry — Bảo vệ USB trên Windows</title>
-<link rel="stylesheet" href="style.css?v=4">
+<link rel="stylesheet" href="style.css?v=24">
 <body>
-<header><nav><a class="logo" href="#"><svg width="34" height="38" viewBox="0 0 36 40"><path fill="#1957ed" d="M18 1 35 7v12q0 12-17 20Q1 31 1 19V7Z"/><path fill="none" stroke="white" stroke-width="2.3" d="M18 29V10m-4 4 4-4 4 4M18 24l-6-5v-3m6 5 6-5v-2"/></svg>USB <span>Sentry</span></a><a href="#app">Giao diện</a><a href="#guide">Hướng dẫn</a><a href="#stats">Lượt tải</a><a href="#contact">Liên hệ</a><a class="top" href="#download">Tải cho Windows ↓</a></nav></header>
+<header><nav><a class="logo" href="#"><svg width="34" height="38" viewBox="0 0 36 40"><path fill="#1957ed" d="M18 1 35 7v12q0 12-17 20Q1 31 1 19V7Z"/><path fill="none" stroke="white" stroke-width="2.3" d="M18 29V10m-4 4 4-4 4 4M18 24l-6-5v-3m6 5 6-5v-2"/></svg>USB <span>Sentry</span></a><a href="#app">Chức năng</a><a href="#guide">Hướng dẫn</a><a href="#stats">Lượt tải</a><a href="#contact">Liên hệ</a><a class="top" href="#download">Tải cho Windows ↓</a></nav></header>
 <main>
 <section class="hero" id="download"><div>
 <div class="tag"><i></i> WINDOWS 10 & 11　 /　 x64</div>
-<h1>USB lạ vừa cắm?<br><em>Máy tự khóa.</em></h1>
-<p>USB Sentry 2.4 khóa màn hình và ngắt Wi-Fi, mạng dây khi phát hiện ổ USB lạ hoặc điện thoại qua WPD. Rút hết thiết bị lạ để tự khôi phục mạng và giữ bảo vệ.</p>
+<h1>USB lạ vừa cắm?<br><em>Màn hình tự khóa.</em></h1>
+<p>Khi bật bảo vệ, USB Sentry yêu cầu Windows khóa màn hình, chặn ổ USB lạ và ngắt Wi-Fi, mạng dây. Rút hết thiết bị lạ để khôi phục mạng mà vẫn bật bảo vệ.</p>
 <a class="cta" id="get" href="https://github.com/MarcusTr98/USB-Sentry-Download/releases/download/v2.4.0-preview.1/Setup.exe"><svg width="21" height="21" viewBox="0 0 21 21" fill="currentColor"><path d="M0 3l9-1v8H0zm10-1L21 0v10H10zM0 11h9v8l-9-1zm10 0h11v10l-11-2z"/></svg>Tải Setup.exe <span>↓</span></a> <a class="how" href="#guide">Hướng dẫn cài đặt ↓</a>
-<div class="meta"><span id="version">Bản thử nghiệm</span> · <span id="size">x64</span> · Đã kèm .NET · Cài đặt offline</div>
-</div><img src="shield.svg" alt="Khiên xanh bảo vệ ổ USB"></section>
+<div class="release"><a id="version" href="https://github.com/MarcusTr98/USB-Sentry-Download/releases/tag/v2.4.0-preview.1">v2.4.0 thử nghiệm 1</a> <span>Cập nhật <time id="published" datetime="2026-12-28">28/12/2026</time></span></div>
+<div class="meta"><span id="size">57,4 MB</span> · Đã kèm .NET · Cài đặt ngoại tuyến · <a href="#app">Thử mô phỏng ↓</a></div>
+</div>
+<figure>
+<a id="zoom" href="devices-2.4.png" target="_blank" rel="noopener"><img id="shot" src="devices-2.4.png" width="1740" height="1250" alt="USB Sentry 2.4 đang bật bảo vệ, hiển thị ổ tin cậy và ổ lạ"></a>
+<div class="tabs"><button aria-pressed="true">USB của tôi</button><button aria-pressed="false">Lịch sử</button></div>
+<figcaption>Giao diện 2.4 · Dữ liệu minh họa · Nhấn ảnh để phóng to</figcaption>
+</figure></section>
 <aside><b>Windows Home</b><span>Ứng dụng thử vô hiệu hóa ổ USBSTOR lạ sau khi nhận diện. Trong lúc chờ, tệp có thể vẫn truy cập được. Nên thử trực tiếp tại máy, tránh dùng qua Remote Desktop.</span></aside>
-<section id="app" class="duo"><div><div class="tag">01　 /　 TRÊN MÁY CỦA BẠN</div><h2>Biết ổ nào <br>vừa kết nối.</h2><p>Nhấp đúp biểu tượng khiên cạnh đồng hồ. Chọn ổ cá nhân có số sê-ri hoặc xem lại thời điểm thiết bị lạ xuất hiện.</p><div class="tabs"><button aria-pressed="true">USB của tôi</button><button aria-pressed="false">Lịch sử</button></div></div>
-<figure><img id="shot" src="devices.png" alt="Giao diện USB của tôi"><figcaption>Giao diện Windows 11 Pro · Dữ liệu minh họa</figcaption></figure></section>
+<section id="app">
+<div class="tag">01　 /　 CHỨC NĂNG MỚI TRONG BẢN 2.4</div>
+<h2>Khi cắm USB lạ, điều gì xảy ra?</h2>
+<div class="flow">
+<ol class="timeline">
+<li><h3>Windows khóa màn hình một lần</h3><p>Máy vẫn chạy. Mở khóa bằng PIN hoặc mật khẩu. Nếu giữ nguyên cùng một USB, ứng dụng không yêu cầu khóa lại cho lần cắm đó.</p></li>
+<li><h3>Bạn quyết định cách xử lý</h3><p>Giữ chặn, tin cậy ổ có số sê-ri hợp lệ hoặc khôi phục riêng kết nối mạng. Mở lại hộp thoại bằng nút <b>Xử lý USB lạ</b>.</p></li>
+<li><h3>Rút ổ lạ cuối cùng, mạng tự bật lại</h3><p>Nếu có hai ổ lạ, rút một ổ thì mạng vẫn ngắt. Khi rút cả hai, ứng dụng chỉ bật lại những card mạng mà nó đã tắt. Chế độ bảo vệ vẫn bật.</p></li>
+</ol>
+<div class="demo">
+<div class="tag">THỬ TRÊN WEB · MÔ PHỎNG</div>
+<div class="dialog">
+<div class="caption"><img src="shield.svg" alt=""> USB Sentry</div>
+<h3>Phát hiện USB không tin cậy</h3>
+<div class="device">SanDisk Ultra USB 3.0</div>
+<button data-choice="block">Tiếp tục chặn USB</button>
+<button data-choice="allow">Cho phép USB này</button>
+<button data-choice="network">Khôi phục mạng</button>
+</div>
+<p id="result" role="status">Chọn một nút để xem kết quả với một ổ lạ. Mô phỏng không thay đổi cài đặt trên máy bạn.</p>
+</div>
+</div>
+<div class="control"><h3>Bật hoặc tắt bảo vệ ngay trên Desktop</h3>
+<p>Mở <b>USB Sentry</b> trên Desktop. Khi bảo vệ đang bật, nút đỏ dùng để tắt. Khi bảo vệ đang tắt, nút xanh dùng để bật. Windows khởi động lại vẫn giữ lựa chọn của bạn.</p>
+<div><button id="toggle" aria-pressed="true">Tắt chế độ bảo vệ</button><small id="example" role="status">Mô phỏng · Đang bật bảo vệ</small></div></div>
+</section>
 <section id="guide"><div class="tag">02　 /　 BẮT ĐẦU</div><h2>Cài USB Sentry trong 4 bước</h2>
 <p class="intro">Dành cho Windows 10 bản 22H2 và Windows 11, máy 64 bit (x64). Không cần cài thêm .NET. Nếu dùng máy của đơn vị, hãy hỏi người phụ trách máy trước khi cài.</p>
 <ol class="steps">
@@ -24,6 +54,7 @@
 <div class="help"><b>Windows cảnh báo hoặc yêu cầu mật khẩu quản trị?</b> Bản thử nghiệm chưa có chữ ký xác nhận nhà phát hành của Windows. Nếu không chắc chắn, hãy dừng cài đặt và <a href="#contact">liên hệ Marcus Tran</a>. Không tắt phần mềm bảo mật hoặc gửi mã PIN cho người khác.</div>
 <details><summary>Cắm USB xong máy tự khóa, phải làm sao?</summary>Đăng nhập lại rồi chọn <b>Tiếp tục chặn USB</b>, <b>Cho phép USB này</b> (ổ có số sê-ri hợp lệ) hoặc <b>Khôi phục mạng</b>. Cho phép ổ sẽ chuyển sang chế độ cá nhân. Khôi phục mạng vẫn giữ chặn USB. Nếu tiếp tục chặn, mạng tự bật lại khi rút hết thiết bị lạ. Mở lại hộp thoại bằng <b>Xử lý USB lạ</b>.</details>
 <details><summary>Máy của tôi được bảo vệ ở mức nào?</summary>Windows Home không áp dụng chính sách chặn theo nhóm ổ. Trên Pro, Education và Enterprise, ứng dụng cấu hình chặn ổ rời, thêm hạn chế truyền tệp WPD với Windows 11. Điện thoại vẫn sạc được. Chế độ cá nhân xử lý USBSTOR sau khi kết nối nên có độ trễ. Một số thiết bị không được nhận diện.</details>
+<details><summary>Đang dùng bản cũ, nâng cấp lên 2.4 thế nào?</summary>Lưu tài liệu, rút USB và điện thoại. Nhấp chuột phải vào biểu tượng khiên cạnh đồng hồ và chọn <b>Thoát ứng dụng</b>. Tải và chạy <a href="#download">Setup.exe</a> mới với quyền quản trị. Sau khi cài, mở USB Sentry từ Desktop và kiểm tra số phiên bản cùng trạng thái bảo vệ.</details>
 <details><summary>Làm sao cập nhật khi máy không có mạng?</summary>Từ phiên bản 2.3, USB Sentry không kết nối Internet, không tự kiểm tra phiên bản hay tải tệp. Dùng máy có mạng để tải Setup.exe từ trang này, sau đó chuyển bộ cài bằng phương tiện được phép. Đóng bản cũ ở khay hệ thống trước khi chạy bộ cài mới.</details>
 <details><summary>Dữ liệu nào được gửi đi?</summary>Ứng dụng lưu nhật ký trên máy. Chỉ khi bạn mở website hoặc tải bộ cài bằng trình duyệt, GitHub mới xử lý các yêu cầu đó. Thống kê dựa trên lượt tải, không theo dõi máy cài đặt. <a id="hash" href="https://github.com/MarcusTr98/USB-Sentry-Download/releases">Xem SHA-256</a></details>
 </section>
@@ -39,4 +70,4 @@
 <div><span>Email</span><a href="mailto:marcus.tran2202@gmail.com">marcus.tran2202@gmail.com</a></div>
 </address></section></main>
 <footer>USB Sentry　 /　 Windows x64 <a href="https://github.com/MarcusTr98/USB-Sentry-Download/releases">Các bản phát hành ↗</a></footer>
-<script src="site.js"></script></body></html>
+<script src="site.js?v=24"></script></body></html>
