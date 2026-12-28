@@ -2,7 +2,7 @@ const el=id=>document.getElementById(id);
 const tabs=document.querySelectorAll('.tabs button');
 tabs.forEach((b,i)=>b.onclick=()=>{
   tabs.forEach(t=>t.setAttribute('aria-pressed',String(t===b)));
-  el('zoom').href=el('shot').src=i?'history-2.4.png':'devices-2.4.png';
+  el('zoom').href=el('shot').src=i?'history-2.5.png':'devices-2.5.png';
   el('shot').alt=b.textContent;
 });
 const repo='MarcusTr98/USB-Sentry-Download';
