@@ -1,1 +1,9 @@
-{}
+{
+  "v2.6.0-preview.18": {
+    "Notes": "Xem điểm mới ngay trong thông báo cập nhật, trước khi tải bộ cài.\nChọn “Để sau” để tiếp tục làm việc và mở lại ghi chú khi bạn sẵn sàng.\nXem lịch sử thay đổi và ngày phát hành của từng phiên bản trên trang tải USB Sentry.",
+    "NotesSignature": "frajaP+zFjwQNlPNWMvr4/VZUj5k98WSBrYXJkJYGOlp/7Xz1d8toX8nxUWOBqRhabvI7GwZbkhH7oFHErejBj0H5YT1bVt8gLLj41xHXwVULEgvP3b0nlw0sv+6zWdyW0dVaAg8ZfH6yzJ4xOF0z/FN9CGMMY2e4KXmoxZPA3c0r6ZkoLoEzxUZUCGzrxp/JQ627Nc61PXk6GkOIcNlkSI7UtPsLBuMWmp5xXlNlJyYw8SsxhRp0EokymdKJMXlhxyW7e4aQ+SI880fTEeJef0Pglmi6/mQMfnFqcE8o4nSXPChHGh2p96HyRccxFFTW3JWT0P2T499tj9dTG5SrsNLfykYwjbELvnnEVjjSj84AxwYojIqWYnE8H8sMrSIgKPNebYNjOmNEnKQEwedCB+GjqDiPxLy5y+UWQ1t3xirY/AZyuFxPSsZqx7f5QFRFP/JqoLCScCStYjncLHEPXKp0h9EIm3u9W02qrqzLOIq8953FBqiBhN66GiNACuz",
+    "Sha256": "c1b451362175c4118d2217518cb07186886dcecdb4d558a52a76fdecfdea537c",
+    "Signature": "mmBQsm0G0ayJiuYHpQtoC7MAFzQQyVfY4Zj/mnGnMCiAvVC9uRBlm+J0oH6W4fT5pUm/u8r+pHCe809xcxAsbZt2oqUJRPl/B0R+A5uN3h9XFmDz4iEE5j5ahlZ+oVRgHgdd+lCD4HOoOVPWY06HT0aNMxETmatJERNkK1ZU/WPAfOXONWeabTPKUbmYKfUUDG5xBbiFPzGxEu0MUnmmHYUCvXKXZ9FHDblsQlJLMmHT3g13/++UHginGhMPlWHoFTwU5cGhnkjDkqg4Nz2QGvfH1iEAi3sMDC4WIi2Gifk9wnFI4dH86MEBwLqD+oZtvEUWAxgKHXgxMocdclraPGNb9PZJ5naWGeul1FXFahfsfIpLz1bq9kS/s3J3QZtTPVEjjpnWuCNQXAHeDvUoMPyAIiPPJw8cwklBwSDRCjDbcIpd7LuK+CXMMy3hIiGCRcNfpjFzME625PpEMXqzesHGjrQ+CQlEpRJInWs2I3pVju/EXkDJRzIfKHIihUQS",
+    "Tag": "v2.6.0-preview.18"
+  }
+}
