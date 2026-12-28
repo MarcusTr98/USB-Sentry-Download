@@ -24,7 +24,6 @@ async function load(){
  const s=await (await fetch('stats.json',{cache:'no-cache'})).json();
  el('get').href='https://github.com/'+repo+'/releases/download/'+s.tag+'/Setup.exe';
  el('version').textContent=s.tag.replace('-preview.',' thử nghiệm ');
- el('version').href='https://github.com/'+repo+'/releases/tag/'+s.tag;
  if(s.published){
    el('published').dateTime=s.published;
    el('published').textContent=s.published.split('-').reverse().join('/');

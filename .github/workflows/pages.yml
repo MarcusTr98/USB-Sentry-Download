@@ -28,7 +28,7 @@ jobs:
       - run: |
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git config user.name 'github-actions[bot]'
-          git add site/stats.json site/version.json site/index.html
+          git add notes.json site/stats.json site/version.json site/index.html
           if ! git diff --cached --quiet; then
             git commit -m "Refresh verified release and daily downloads"
             git push

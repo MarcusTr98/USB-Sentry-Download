@@ -1,14 +1,14 @@
 <!doctype html><html lang="vi"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Tải USB Sentry cho Windows 10 và 11. Giám sát ổ USB lạ, tự khóa màn hình và quản lý ổ cá nhân."><title>USB Sentry — Bảo vệ USB trên Windows</title>
-<link rel="stylesheet" href="style.css?v=24">
+<link rel="stylesheet" href="style.css?v=26">
 <body>
-<header><nav><a class="logo" href="#"><svg width="34" height="38" viewBox="0 0 36 40"><path fill="#1957ed" d="M18 1 35 7v12q0 12-17 20Q1 31 1 19V7Z"/><path fill="none" stroke="white" stroke-width="2.3" d="M18 29V10m-4 4 4-4 4 4M18 24l-6-5v-3m6 5 6-5v-2"/></svg>USB <span>Sentry</span></a><a href="#app">Chức năng</a><a href="#guide">Hướng dẫn</a><a href="#stats">Lượt tải</a><a href="#contact">Liên hệ</a><a class="top" href="#download">Tải cho Windows ↓</a></nav></header>
+<header><nav><a class="logo" href="#"><svg width="34" height="38" viewBox="0 0 36 40"><path fill="#1957ed" d="M18 1 35 7v12q0 12-17 20Q1 31 1 19V7Z"/><path fill="none" stroke="white" stroke-width="2.3" d="M18 29V10m-4 4 4-4 4 4M18 24l-6-5v-3m6 5 6-5v-2"/></svg>USB <span>Sentry</span></a><a href="#app">Chức năng</a><a href="#guide">Hướng dẫn</a><a href="#updates">Lịch sử cập nhật</a><a href="#stats">Lượt tải</a><a href="#contact">Liên hệ</a><a class="top" href="#download">Tải cho Windows ↓</a></nav></header>
 <main>
 <section class="hero" id="download"><div>
 <div class="tag"><i></i> WINDOWS 10 & 11　 /　 x64</div>
 <h1>USB lạ vừa cắm?<br><em>Màn hình tự khóa.</em></h1>
 <p>Khi bật bảo vệ, USB Sentry yêu cầu Windows khóa màn hình, chặn ổ USB lạ và ngắt Wi-Fi, mạng dây. Rút hết thiết bị lạ để khôi phục mạng mà vẫn bật bảo vệ.</p>
 <a class="cta" id="get" href="https://github.com/MarcusTr98/USB-Sentry-Download/releases/download/v2.5.0-preview.17/Setup.exe"><svg width="21" height="21" viewBox="0 0 21 21" fill="currentColor"><path d="M0 3l9-1v8H0zm10-1L21 0v10H10zM0 11h9v8l-9-1zm10 0h11v10l-11-2z"/></svg>Tải Setup.exe <span>↓</span></a>
-<div class="release"><a id="version" href="https://github.com/MarcusTr98/USB-Sentry-Download/releases/tag/v2.5.0-preview.17">v2.5.0 thử nghiệm 17</a> <span>Cập nhật <time id="published" datetime="2026-12-28">28/12/2026</time></span></div>
+<div class="release"><a id="version" href="#updates" title="Xem lịch sử cập nhật">v2.5.0 thử nghiệm 17</a> <span>Cập nhật <time id="published" datetime="2026-12-28">28/12/2026</time></span></div>
 <div class="meta"><span id="size">57,4 MB</span> · Đã kèm .NET</div>
 </div>
 <figure>
@@ -59,16 +59,29 @@
 <details><summary>Có thể dùng khi không có Internet không?</summary>Chức năng bảo vệ USB vẫn chạy khi mất mạng. Để tắt kiểm tra định kỳ, nhấp chuột phải vào biểu tượng khiên cạnh đồng hồ rồi bỏ chọn <b>Tự kiểm tra cập nhật</b>. Nếu máy không có mạng, bạn có thể chuyển bộ cài từ máy khác qua phương tiện được phép.</details>
 <details><summary>Dữ liệu nào được gửi đi?</summary>Nhật ký và danh sách USB nằm trên máy. Khi ứng dụng kiểm tra phiên bản hoặc tải bộ cài, GitHub có thể nhận thông tin kết nối như địa chỉ IP. Ứng dụng không gửi tên ổ hay số sê-ri USB. <a id="hash" href="https://github.com/MarcusTr98/USB-Sentry-Download/releases">Xem SHA-256</a></details>
 </section>
+<section id="updates">
+<div class="tag">03　 /　 PHIÊN BẢN</div>
+<h2>Lịch sử cập nhật</h2>
+<!-- release-list -->
+<details open><summary><strong>v2.5.0</strong><span>Thử nghiệm 17</span><b>Mới nhất</b><time datetime="2026-12-28">28/12/2026</time></summary><ul><li>Kiểm tra phiên bản khi mở ứng dụng và mỗi 6 giờ. Bạn có thể tắt kiểm tra tự động ở khay hệ thống.</li><li>Chọn Cập nhật ngay để tải bộ cài. Ứng dụng kiểm tra chữ ký và mã SHA-256 trước khi mở tệp.</li></ul></details>
+<details><summary><strong>v2.4.0</strong><span>Thử nghiệm 16</span><time datetime="2026-12-28">28/12/2026</time></summary><ul><li>Tự động kiểm thử, quét virus và kiểm tra tệp tải về trước khi đưa phiên bản mới lên trang tải.</li></ul></details>
+<details><summary><strong>v2.4.0</strong><span>Thử nghiệm 1</span><time datetime="2026-12-28">28/12/2026</time></summary><ul><li>Thêm nút bật/tắt bảo vệ, ghi nhớ lựa chọn sau khi khởi động lại và tạo biểu tượng trên Desktop.</li><li>Khi phát hiện USB lạ, máy ngắt mạng và khóa màn hình một lần cho cùng kết nối. Rút hết thiết bị lạ để khôi phục mạng.</li><li>Sau khi mở khóa, bạn có thể giữ chặn, cho phép ổ hợp lệ hoặc chỉ khôi phục mạng.</li></ul></details>
+<details><summary><strong>v2.3.0</strong><span>Thử nghiệm 1</span><time datetime="2026-12-25">25/12/2026</time></summary><ul><li>Chuyển sang hoạt động ngoại tuyến, bỏ kiểm tra cập nhật qua mạng và giảm tần suất kiểm tra khi máy rảnh.</li></ul></details>
+<details><summary><strong>v2.2.0</strong><span>Thử nghiệm 1</span><time datetime="2026-12-25">25/12/2026</time></summary><ul><li>Bổ sung kiểm tra bản mới và xác minh bộ cài khi nâng cấp trên máy.</li></ul></details>
+<details><summary><strong>v2.1.0</strong><span>Thử nghiệm 1</span><time datetime="2026-12-25">25/12/2026</time></summary><ul><li>Hỗ trợ Windows Home và theo dõi điện thoại kết nối qua USB ở chế độ truyền tệp.</li></ul></details>
+<details><summary><strong>v2.0.0</strong><span>Thử nghiệm 1</span><time datetime="2026-12-24">24/12/2026</time></summary><ul><li>Ra mắt ứng dụng Windows chạy ngầm, danh sách USB tin cậy và khóa màn hình khi phát hiện ổ lạ.</li><li>Tích hợp .NET trong bộ cài để có thể cài đặt ngoại tuyến.</li></ul></details>
+<!-- /release-list -->
+</section>
 <section id="stats" aria-label="Thống kê lượt tải">
 <div class="summary"><h2><strong id="total">—</strong> lượt tải</h2><small id="stamp"></small></div>
 <details><summary>Theo phiên bản</summary><div id="rows"></div><a href="stats.json">Tải thống kê theo ngày ↗</a></details>
 </section>
 <section id="contact" aria-label="Liên hệ công việc">
-<div><div class="tag">03　 /　 LIÊN HỆ CÔNG VIỆC</div>
+<div><div class="tag">04　 /　 LIÊN HỆ CÔNG VIỆC</div>
 <div class="profile"><img src="marcus-tran.jpg" width="112" height="112" loading="lazy" alt="Chân dung Marcus Tran"><div><h2>Marcus Tran</h2><span>Nhà phát triển USB Sentry</span></div></div></div>
 <address>
 <div><span>SĐT / Zalo</span><a href="tel:+84907640098">0907.640.098</a> <a class="zalo" href="https://zalo.me/84907640098" target="_blank" rel="noopener noreferrer">Mở Zalo ↗</a></div>
 <div><span>Email</span><a href="mailto:marcus.tran2202@gmail.com">marcus.tran2202@gmail.com</a></div>
 </address></section></main>
 <footer>USB Sentry　 /　 Windows x64 <a href="https://github.com/MarcusTr98/USB-Sentry-Download/releases">Các bản phát hành ↗</a></footer>
-<script src="site.js?v=25"></script></body></html>
+<script src="site.js?v=26"></script></body></html>

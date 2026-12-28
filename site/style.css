@@ -67,3 +67,21 @@ button:hover{filter:brightness(.92)}
 #toggle{margin:0 auto 5px}
 @media(max-width:980px){.hero .how{display:block;margin-left:0}.flow{gap:3%}.demo{padding:22px}}
 @media(max-width:800px){.hero,.flow,.control{grid-template-columns:100%;gap:28px}.hero img{max-width:none}.hero p{max-width:none}.control div{grid-area:auto}#app{padding:48px 0}.timeline li{padding-left:50px}.demo{padding:20px 14px}.dialog{padding:0 14px 14px}.caption{margin:0 -14px 16px}#app h3{font-size:19px}.hero{padding-bottom:32px}.flow{margin:28px 0}}
+
+#updates{padding:25px 0 55px}
+#updates h2{margin-bottom:32px}
+#updates details{padding:0}
+#updates summary{display:flex;align-items:center;gap:12px;padding:20px 4px;font-size:15px;list-style:none}
+#updates summary::-webkit-details-marker{display:none}
+#updates summary:after{content:'+';font-size:22px;color:#235dd5;width:20px;text-align:center}
+#updates [open] summary:after{content:'−'}
+#updates summary strong{font-size:20px}
+#updates summary span,#updates time{color:#526889;font-weight:500}
+#updates time{margin-left:auto;font-size:14px;font-variant-numeric:tabular-nums}
+#updates summary b{color:#006b55;background:#dbf8ed;border-radius:16px;font-size:12px;padding:3px 10px}
+#updates [open] summary{margin-bottom:0;color:#1851c8}
+#updates ul{padding:0 20px 22px 26px;max-width:920px;margin:0}
+#updates li+li{margin-top:7px}
+#updates li::marker{color:#2460dc}
+@media(min-width:921px) and (max-width:1100px){nav{gap:15px}}
+@media(max-width:580px){#updates summary{display:grid;grid-template-columns:auto 1fr auto auto;gap:4px 8px;font-size:13px}#updates summary strong{font-size:17px}#updates time{grid-row:2;grid-column:1/4;margin:0;font-size:13px}#updates summary:after{grid-row:1/3;grid-column:4}#updates summary b{padding:2px 6px;font-size:11px}}

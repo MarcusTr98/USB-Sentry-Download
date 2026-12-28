@@ -2,6 +2,7 @@
 import json, subprocess, re, datetime
 from verify import verify, number, TAG
 from pathlib import Path
+from history import update_history
 
 destination='MarcusTr98/USB-Sentry-Download'
 def gh(*cmd):
@@ -25,12 +26,16 @@ previous=json.loads(path.read_text()) if path.exists() else {}
 history=previous.get('history',{})
 history[today]=sum(stats.values())
 path.write_text(json.dumps(dict(tag=tag,published=published,size=asset(public[tag])['size'],counts=stats,history=history),indent=2)+'\n')
-Path('site/version.json').write_text(json.dumps(meta,indent=2)+'\n')
+Path('site/version.json').write_text(json.dumps(meta,indent=2,ensure_ascii=False)+'\n')
 
 # Keep the static fallback current for visitors without JavaScript.
 html=Path('site/index.html')
 text=html.read_text()
 text=TAG.sub(tag, text)
+rows=update_history(public, meta, lambda t: download(destination,t,'version.json'))
+start='<!-- release-list -->'
+end='<!-- /release-list -->'
+text=text[:text.index(start)+len(start)]+'\n'+rows+'\n'+text[text.index(end):]
 text=re.sub(r'(<a id="version"[^>]+>)[^<]+', lambda m: m[1]+tag.replace('-preview.', ' thử nghiệm '), text)
 text=re.sub(r'<time id="published"[^>]+>[^<]+', f'<time id="published" datetime="{published}">' + '/'.join(reversed(published.split('-'))), text)
 size=f"{asset(public[tag])['size']/1e6:.1f}".replace('.', ',')

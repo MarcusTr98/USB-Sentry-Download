@@ -37,9 +37,11 @@ def promote(folder, tag):
         return
     release = releases.get(tag)
     if not release:
+        notes = json.loads((folder/'version.json').read_text()).get('Notes', '')
+        intro = '### Có gì mới?\n\n' + ''.join('- '+line+'\n' for line in notes.splitlines()) + '\n' if notes else ''
         body = dict(tag_name=tag, target_commitish='main', draft=True, prerelease=True,
                     name='USB Sentry ' + tag,
-                    body='Tải Setup.exe cho Windows 10 22H2 hoặc 11 x64. Đã kèm .NET. '
+                    body=intro + 'Tải Setup.exe cho Windows 10 22H2 hoặc 11 x64. Đã kèm .NET. '
                          'Rút USB và điện thoại, thoát bản cũ trước khi cài. USB lạ có thể khóa màn hình '
                          'và ngắt mạng. Tránh dùng qua Remote Desktop. Bản thử nghiệm chưa ký Authenticode.')
         release = json.loads(subprocess.check_output(
